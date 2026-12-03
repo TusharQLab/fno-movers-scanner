@@ -6,7 +6,6 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Market](https://img.shields.io/badge/Market-NSE%20India-orange)
 ![Analysis](https://img.shields.io/badge/Analysis-Quantitative%20Screening-green)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 ---
 
